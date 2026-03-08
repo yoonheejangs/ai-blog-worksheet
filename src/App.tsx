@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 // 📢 [선생님 전용] 아래 따옴표 안에 API 키를 넣어주세요. (비워두면 학생이 직접 화면에 입력합니다)
 // 이전의 잘못된 키를 지우고 비워두었습니다.
 // ==============================================================================
-const apiKey = "AIzaSyCRIjlW3XdjMwt5DHvTk7iF06zHb1v6-9Y"; 
+const apiKey = ""; 
 
 // --- Helper: UI Components ---
 const Spinner = () => (
